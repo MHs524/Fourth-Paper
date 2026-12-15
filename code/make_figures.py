@@ -143,7 +143,12 @@ def fig_leads(runs):
                yerr=sds, capsize=2, error_kw=dict(lw=0.7),
                label="%d s" % (t // 100))
     ax.set_xticks(x)
-    ax.set_xticklabels(uniq, rotation=30, ha="right")
+    # Spell out single-lead names: a bare "I" reads as the digit 1.
+    display = {'12': '12 leads', 'I+II+V1+V5': 'I, II, V1, V5',
+               'I+II': 'I, II', 'I': 'Lead I', 'II': 'Lead II',
+               'V1': 'Lead V1'}
+    ax.set_xticklabels([display.get(n, n) for n in uniq], rotation=30,
+                       ha="right", fontsize=8)
     ax.set_ylabel("macro-AUC")
     ax.set_ylim(0.5, max(0.95, np.nanmax(means) + np.nanmax(sds) + 0.05))
     ax.legend(fontsize=7)
