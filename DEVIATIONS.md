@@ -36,6 +36,19 @@ does reach the frozen 5, 10 and 20% targets in the JSON, so the paper reports
 it. The text says the protocol fixed four hypotheses and reports the result
 with the data as released.
 
+**Update 2026-12-15 (set-level rule computed at the frozen targets).**
+`code/set_risk.py` re-scores the val and test folds with the saved `ltn`
+checkpoints (no retraining) and writes `results/set_risk.json`. Check:
+the recomputed 30 % set-level values and the 10 % top-1 values reproduce
+the released JSON exactly (max. abs. difference 0). At 5, 10 and 20 % no
+threshold on the 0.01 grid meets the bound with at least 20 reported val
+records, at any duration or seed: the smallest val upper bound is
+0.202-0.270 at 2 s and longer and 0.319-0.321 at 1 s, so coverage is 0 and
+the error is undefined. At 30 %, mean test coverage is 0.50 at 10 s (error
+0.28, mean set size 1.00) and 0 at 1 s. The paper now reports this in the
+Discussion and Limitations. The top-1 rule remains the rule with results
+at the frozen targets, because it alone can meet them.
+
 **Effect on the hypotheses.** H3 was tested on the top-1 numbers from the
 JSON: realised error stays near the target (0.09 at 10 s and a 10% target),
 but coverage at 10 s is 0.47, under one half. H3 stays "partly supported and
@@ -97,7 +110,10 @@ that the rule cannot report. The bar itself (one half) is unchanged.
 ## 5. Protocol items that the paper does not report (2026-12-15)
 
 These items are in PROTOCOL.md but have no result in `results/*.json`, and
-the paper does not claim them.
+the paper does not claim them. (Updated 2026-12-15: the set-level rule at
+5, 10 and 20 % is now computed in `results/set_risk.json` by
+`code/set_risk.py` without retraining, with the result above; the
+following gaps remain.)
 
 - **Baselines.** The protocol lists a confidence threshold on the maximum
   class probability and an entropy threshold as comparison rules. The release
@@ -113,4 +129,6 @@ the paper does not claim them.
   10 % target reaches at most 0.47 at 10 s, so no duration meets the 50 % bar.
   The paper reports this as the H3 failure.
 - **AUPRC and Brier score.** The protocol lists both in the duration sweep.
-  Both are in the JSON files; the paper reports macro-AUC, macro-F1 and ECE.
+  Both are in the JSON files. (Updated 2026-12-15: both are now reported in
+  Table 1 and in the Duration results text; the paper still reports
+  macro-AUC, macro-F1 and ECE as its main measures.)
