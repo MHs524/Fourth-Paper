@@ -14,7 +14,7 @@ duration in the sweep. Alphas 0.05, 0.10, 0.20 are the frozen targets;
 
 Writes results/set_risk.json. A threshold of 1.01 means that no threshold
 on the 0.01 grid met the target with at least 20 reported val records, so
-the rule reports nothing on test (coverage 0, error nan).
+the rule reports nothing on test (coverage 0, error null in the JSON).
 """
 from __future__ import annotations
 
@@ -33,6 +33,17 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "results", "set_risk.json")
 DURS = [1, 2, 3, 4, 6, 8, 10]
 ALPHAS = (0.05, 0.10, 0.20, 0.30)  # 0.30 reproduces the released set0.30 values
+
+
+def strict(obj):
+    """Replace NaN with None so the JSON is strict (null, not NaN)."""
+    if isinstance(obj, float) and obj != obj:
+        return None
+    if isinstance(obj, dict):
+        return {k: strict(v) for k, v in obj.items()}
+    if isinstance(obj, list):
+        return [strict(v) for v in obj]
+    return obj
 
 
 def main():
@@ -96,7 +107,7 @@ def main():
         res["runs"].append(run)
 
     with open(OUT, "w") as f:
-        json.dump(res, f, indent=1)
+        json.dump(strict(res), f, indent=1)
     print("wrote", OUT)
 
     print("\nmean over seeds (coverage / error / set size):")

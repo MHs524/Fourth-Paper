@@ -16,28 +16,28 @@
       "0.05": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.10": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.20": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.30": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       }
@@ -53,21 +53,21 @@
       "0.05": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.10": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.20": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
@@ -90,21 +90,21 @@
       "0.05": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.10": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.20": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
@@ -127,21 +127,21 @@
       "0.05": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.10": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.20": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
@@ -164,21 +164,21 @@
       "0.05": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.10": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.20": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
@@ -201,21 +201,21 @@
       "0.05": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.10": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.20": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
@@ -238,21 +238,21 @@
       "0.05": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.10": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.20": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
@@ -280,28 +280,28 @@
       "0.05": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.10": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.20": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.30": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       }
@@ -317,21 +317,21 @@
       "0.05": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.10": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.20": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
@@ -354,21 +354,21 @@
       "0.05": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.10": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.20": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
@@ -391,21 +391,21 @@
       "0.05": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.10": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.20": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
@@ -428,21 +428,21 @@
       "0.05": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.10": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.20": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
@@ -465,21 +465,21 @@
       "0.05": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.10": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.20": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
@@ -502,21 +502,21 @@
       "0.05": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.10": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.20": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
@@ -544,28 +544,28 @@
       "0.05": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.10": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.20": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.30": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       }
@@ -581,21 +581,21 @@
       "0.05": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.10": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.20": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
@@ -618,21 +618,21 @@
       "0.05": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.10": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.20": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
@@ -655,21 +655,21 @@
       "0.05": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.10": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.20": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
@@ -692,21 +692,21 @@
       "0.05": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.10": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.20": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
@@ -729,21 +729,21 @@
       "0.05": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.10": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.20": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
@@ -766,21 +766,21 @@
       "0.05": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.10": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
       "0.20": {
        "threshold": 1.01,
        "coverage": 0.0,
-       "error": NaN,
+       "error": null,
        "set_size": 0.0,
        "n_reported": 0
       },
