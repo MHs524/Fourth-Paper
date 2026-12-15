@@ -133,16 +133,19 @@ def fig_leads(runs):
     x = np.arange(len(uniq))
     w = 0.8 / len(durs)
     for j, t in enumerate(durs):
-        vals = []
+        means, sds = [], []
         for n in uniq:
-            v = [r["auc"] for r in runs[0]["leads"] if r["leads"] == n and r["t"] == t]
-            vals.append(v[0] if v else np.nan)
-        ax.bar(x + (j - (len(durs) - 1) / 2) * w, vals, width=w,
+            vals = [r["auc"] for run in runs for r in run["leads"]
+                    if r["leads"] == n and r["t"] == t]
+            means.append(np.nanmean(vals) if vals else np.nan)
+            sds.append(np.nanstd(vals) if vals else np.nan)
+        ax.bar(x + (j - (len(durs) - 1) / 2) * w, means, width=w,
+               yerr=sds, capsize=2, error_kw=dict(lw=0.7),
                label="%d s" % (t // 100))
     ax.set_xticks(x)
     ax.set_xticklabels(uniq, rotation=30, ha="right")
     ax.set_ylabel("macro-AUC")
-    ax.set_ylim(0.5, max(0.95, np.nanmax(vals) + 0.05))
+    ax.set_ylim(0.5, max(0.95, np.nanmax(means) + np.nanmax(sds) + 0.05))
     ax.legend(fontsize=7)
     fig.tight_layout()
     fig.savefig(os.path.join(FIG, "fig_leads.pdf"))
@@ -152,15 +155,29 @@ def fig_leads(runs):
 def fig_noise(runs):
     fig, ax = plt.subplots(figsize=(3.4, 2.6))
     for snr, ls in ((None, "-"), (10, "--"), (0, ":")):
-        sel = [r for r in runs[0]["noise"] if r["snr_db"] == snr] \
-            if snr is not None else None
-        rows = runs[0]["dur"] if snr is None else sel
-        if not rows:
-            continue
-        d = [r["t"] / 100 for r in rows]
-        v = [r["auc"] for r in rows]
-        ax.plot(d, v, marker="o", ls=ls, lw=1.2,
-                label="clean" if snr is None else "%d dB SNR" % snr)
+        if snr is None:
+            keys_t = sorted({r["t"] for run in runs for r in run["dur"]})
+            means, sds = [], []
+            for t in keys_t:
+                vals = [r["auc"] for run in runs for r in run["dur"]
+                        if r["t"] == t]
+                means.append(np.nanmean(vals))
+                sds.append(np.nanstd(vals))
+            d = [t / 100 for t in keys_t]
+            ax.errorbar(d, means, yerr=sds, marker="o", ls=ls, lw=1.2,
+                        capsize=2, label="clean")
+        else:
+            keys_t = sorted({r["t"] for run in runs for r in run["noise"]
+                             if r["snr_db"] == snr})
+            means, sds = [], []
+            for t in keys_t:
+                vals = [r["auc"] for run in runs for r in run["noise"]
+                        if r["snr_db"] == snr and r["t"] == t]
+                means.append(np.nanmean(vals) if vals else np.nan)
+                sds.append(np.nanstd(vals) if vals else np.nan)
+            d = [t / 100 for t in keys_t]
+            ax.errorbar(d, means, yerr=sds, marker="o", ls=ls, lw=1.2,
+                        capsize=2, label="%d dB SNR" % snr)
     ax.set_xlabel("signal duration (s)")
     ax.set_ylabel("macro-AUC")
     ax.set_xticks([2, 5, 10])
