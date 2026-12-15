@@ -132,3 +132,18 @@ following gaps remain.)
   Both are in the JSON files. (Updated 2026-12-15: both are now reported in
   Table 1 and in the Duration results text; the paper still reports
   macro-AUC, macro-F1 and ECE as its main measures.)
+- **Bootstrap ranges and Holm correction.** The protocol asks for a paired
+  patient-level bootstrap (2 000 resamples, patients as units) for the
+  difference between the full model and each ablation, with alpha = 0.05
+  and Holm correction across the ablation family. The release computes
+  neither; it has no bootstrap code. The paper reports mean and standard
+  deviation over the three seeds and makes no significance claim.
+- **Temperature selection.** The protocol lists temperature among the
+  quantities the validation fold selects. The release computes no
+  temperature and the paper reports no temperature scaling; calibration is
+  reported as measured (ECE by duration).
+- **Zero-padding baseline.** The protocol lists a fixed 10 s model with zero
+  padding at shorter durations as a comparison baseline. The release does
+  not compute it. The reported fixed-10 s ablation trains on 10 s windows
+  only and is tested on centred short windows with no padding (the model
+  accepts any window length).
