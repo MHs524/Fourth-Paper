@@ -1,0 +1,803 @@
+{
+ "tags": [
+  "ltn_s42",
+  "ltn_s43",
+  "ltn_s44"
+ ],
+ "n_val_labelled": 2146,
+ "n_test_labelled": 2158,
+ "runs": [
+  {
+   "tag": "ltn_s42",
+   "dur": [
+    {
+     "t_s": 1,
+     "risk_set": {
+      "0.05": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.10": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.20": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.30": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      }
+     },
+     "check": {
+      "set0.30_max_abs_diff": 0.0,
+      "top1_10_max_abs_diff": 0.0
+     }
+    },
+    {
+     "t_s": 2,
+     "risk_set": {
+      "0.05": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.10": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.20": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.30": {
+       "threshold": 0.89,
+       "coverage": 0.463855421686747,
+       "error": 0.2807192807192807,
+       "set_size": 1.0,
+       "n_reported": 1001
+      }
+     },
+     "check": {
+      "set0.30_max_abs_diff": 0.0,
+      "top1_10_max_abs_diff": 0.0
+     }
+    },
+    {
+     "t_s": 3,
+     "risk_set": {
+      "0.05": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.10": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.20": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.30": {
+       "threshold": 0.89,
+       "coverage": 0.5004633920296571,
+       "error": 0.2833333333333333,
+       "set_size": 1.000925925925926,
+       "n_reported": 1080
+      }
+     },
+     "check": {
+      "set0.30_max_abs_diff": 0.0,
+      "top1_10_max_abs_diff": 0.0
+     }
+    },
+    {
+     "t_s": 4,
+     "risk_set": {
+      "0.05": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.10": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.20": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.30": {
+       "threshold": 0.89,
+       "coverage": 0.5222428174235403,
+       "error": 0.28127772848269744,
+       "set_size": 1.0017746228926354,
+       "n_reported": 1127
+      }
+     },
+     "check": {
+      "set0.30_max_abs_diff": 0.0,
+      "top1_10_max_abs_diff": 0.0
+     }
+    },
+    {
+     "t_s": 6,
+     "risk_set": {
+      "0.05": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.10": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.20": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.30": {
+       "threshold": 0.9,
+       "coverage": 0.5092678405931418,
+       "error": 0.28844404003639673,
+       "set_size": 1.0009099181073704,
+       "n_reported": 1099
+      }
+     },
+     "check": {
+      "set0.30_max_abs_diff": 0.0,
+      "top1_10_max_abs_diff": 0.0
+     }
+    },
+    {
+     "t_s": 8,
+     "risk_set": {
+      "0.05": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.10": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.20": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.30": {
+       "threshold": 0.9,
+       "coverage": 0.5208526413345691,
+       "error": 0.28291814946619215,
+       "set_size": 1.0008896797153024,
+       "n_reported": 1124
+      }
+     },
+     "check": {
+      "set0.30_max_abs_diff": 0.0,
+      "top1_10_max_abs_diff": 0.0
+     }
+    },
+    {
+     "t_s": 10,
+     "risk_set": {
+      "0.05": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.10": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.20": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.30": {
+       "threshold": 0.9,
+       "coverage": 0.5236329935125116,
+       "error": 0.28407079646017697,
+       "set_size": 1.0008849557522124,
+       "n_reported": 1130
+      }
+     },
+     "check": {
+      "set0.30_max_abs_diff": 0.0,
+      "top1_10_max_abs_diff": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "tag": "ltn_s43",
+   "dur": [
+    {
+     "t_s": 1,
+     "risk_set": {
+      "0.05": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.10": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.20": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.30": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      }
+     },
+     "check": {
+      "set0.30_max_abs_diff": 0.0,
+      "top1_10_max_abs_diff": 0.0
+     }
+    },
+    {
+     "t_s": 2,
+     "risk_set": {
+      "0.05": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.10": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.20": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.30": {
+       "threshold": 0.92,
+       "coverage": 0.36561631139944395,
+       "error": 0.24714828897338403,
+       "set_size": 1.0,
+       "n_reported": 789
+      }
+     },
+     "check": {
+      "set0.30_max_abs_diff": 0.0,
+      "top1_10_max_abs_diff": 0.0
+     }
+    },
+    {
+     "t_s": 3,
+     "risk_set": {
+      "0.05": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.10": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.20": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.30": {
+       "threshold": 0.9,
+       "coverage": 0.4735866543095459,
+       "error": 0.2837573385518591,
+       "set_size": 1.0,
+       "n_reported": 1022
+      }
+     },
+     "check": {
+      "set0.30_max_abs_diff": 0.0,
+      "top1_10_max_abs_diff": 0.0
+     }
+    },
+    {
+     "t_s": 4,
+     "risk_set": {
+      "0.05": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.10": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.20": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.30": {
+       "threshold": 0.92,
+       "coverage": 0.4411492122335496,
+       "error": 0.2647058823529412,
+       "set_size": 1.0,
+       "n_reported": 952
+      }
+     },
+     "check": {
+      "set0.30_max_abs_diff": 0.0,
+      "top1_10_max_abs_diff": 0.0
+     }
+    },
+    {
+     "t_s": 6,
+     "risk_set": {
+      "0.05": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.10": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.20": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.30": {
+       "threshold": 0.93,
+       "coverage": 0.42400370713623725,
+       "error": 0.2568306010928962,
+       "set_size": 1.0,
+       "n_reported": 915
+      }
+     },
+     "check": {
+      "set0.30_max_abs_diff": 0.0,
+      "top1_10_max_abs_diff": 0.0
+     }
+    },
+    {
+     "t_s": 8,
+     "risk_set": {
+      "0.05": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.10": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.20": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.30": {
+       "threshold": 0.92,
+       "coverage": 0.47405004633920295,
+       "error": 0.26881720430107525,
+       "set_size": 1.0,
+       "n_reported": 1023
+      }
+     },
+     "check": {
+      "set0.30_max_abs_diff": 0.0,
+      "top1_10_max_abs_diff": 0.0
+     }
+    },
+    {
+     "t_s": 10,
+     "risk_set": {
+      "0.05": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.10": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.20": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.30": {
+       "threshold": 0.92,
+       "coverage": 0.4680259499536608,
+       "error": 0.26534653465346536,
+       "set_size": 1.0,
+       "n_reported": 1010
+      }
+     },
+     "check": {
+      "set0.30_max_abs_diff": 0.0,
+      "top1_10_max_abs_diff": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "tag": "ltn_s44",
+   "dur": [
+    {
+     "t_s": 1,
+     "risk_set": {
+      "0.05": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.10": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.20": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.30": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      }
+     },
+     "check": {
+      "set0.30_max_abs_diff": 0.0,
+      "top1_10_max_abs_diff": 0.0
+     }
+    },
+    {
+     "t_s": 2,
+     "risk_set": {
+      "0.05": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.10": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.20": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.30": {
+       "threshold": 0.88,
+       "coverage": 0.4680259499536608,
+       "error": 0.27623762376237626,
+       "set_size": 1.0,
+       "n_reported": 1010
+      }
+     },
+     "check": {
+      "set0.30_max_abs_diff": 0.0,
+      "top1_10_max_abs_diff": 0.0
+     }
+    },
+    {
+     "t_s": 3,
+     "risk_set": {
+      "0.05": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.10": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.20": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.30": {
+       "threshold": 0.89,
+       "coverage": 0.46987951807228917,
+       "error": 0.26429980276134124,
+       "set_size": 1.0,
+       "n_reported": 1014
+      }
+     },
+     "check": {
+      "set0.30_max_abs_diff": 0.0,
+      "top1_10_max_abs_diff": 0.0
+     }
+    },
+    {
+     "t_s": 4,
+     "risk_set": {
+      "0.05": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.10": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.20": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.30": {
+       "threshold": 0.88,
+       "coverage": 0.5152919369786839,
+       "error": 0.2787769784172662,
+       "set_size": 1.0,
+       "n_reported": 1112
+      }
+     },
+     "check": {
+      "set0.30_max_abs_diff": 0.0,
+      "top1_10_max_abs_diff": 0.0
+     }
+    },
+    {
+     "t_s": 6,
+     "risk_set": {
+      "0.05": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.10": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.20": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.30": {
+       "threshold": 0.89,
+       "coverage": 0.5060240963855421,
+       "error": 0.27564102564102566,
+       "set_size": 1.0,
+       "n_reported": 1092
+      }
+     },
+     "check": {
+      "set0.30_max_abs_diff": 0.0,
+      "top1_10_max_abs_diff": 0.0
+     }
+    },
+    {
+     "t_s": 8,
+     "risk_set": {
+      "0.05": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.10": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.20": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.30": {
+       "threshold": 0.89,
+       "coverage": 0.5134383688600556,
+       "error": 0.27256317689530685,
+       "set_size": 1.0,
+       "n_reported": 1108
+      }
+     },
+     "check": {
+      "set0.30_max_abs_diff": 0.0,
+      "top1_10_max_abs_diff": 0.0
+     }
+    },
+    {
+     "t_s": 10,
+     "risk_set": {
+      "0.05": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.10": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.20": {
+       "threshold": 1.01,
+       "coverage": 0.0,
+       "error": NaN,
+       "set_size": 0.0,
+       "n_reported": 0
+      },
+      "0.30": {
+       "threshold": 0.89,
+       "coverage": 0.5162187210379982,
+       "error": 0.2791741472172352,
+       "set_size": 1.0,
+       "n_reported": 1114
+      }
+     },
+     "check": {
+      "set0.30_max_abs_diff": 0.0,
+      "top1_10_max_abs_diff": 0.0
+     }
+    }
+   ]
+  }
+ ]
+}
