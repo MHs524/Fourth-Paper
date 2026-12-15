@@ -109,6 +109,11 @@ def main():
     lines.append("\\newcommand{\\DurationSlope}{%.4f}" % slope)
     lines.append("\\newcommand{\\EceTen}{%s}" % ms(at(10, "ece")))
     lines.append("\\newcommand{\\EceOne}{%s}" % ms(at(1, "ece")))
+    # AUPRC and Brier for the duration text: mean with s.d. over seeds
+    lines.append("\\newcommand{\\AuprcOne}{%s}" % ms(at(1, "auprc")))
+    lines.append("\\newcommand{\\AuprcTen}{%s}" % ms(at(10, "auprc")))
+    lines.append("\\newcommand{\\BrierOne}{%s}" % ms(at(1, "brier")))
+    lines.append("\\newcommand{\\BrierTen}{%s}" % ms(at(10, "brier")))
 
     # coverage and error of the risk rule at each duration, 10 % target
     for t in (1, 2, 3, 4, 6, 8, 10):
@@ -165,6 +170,15 @@ def main():
     if er is not None:
         lines.append("\\newcommand{\\ExchangeRate}{%.2f}" % er)
         lines.append("\\newcommand{\\LeadSeconds}{%.0f}" % (1.0 / er))
+    # per-seed exchange rates: fit the same grid inside each seed run
+    per_seed = [exchange_rate([r]) for r in runs]
+    if all(v is not None for v in per_seed):
+        pooled = np.array(per_seed, dtype=float)
+        lines.append("\\newcommand{\\ExchangeRateSeeds}{%.3f, %.3f and %.3f}"
+                     % (pooled[0], pooled[1], pooled[2]))
+        lines.append("\\newcommand{\\ExchangeRateSd}{%.3f}" % pooled.std())
+        lines.append("\\newcommand{\\ExchangeRateRange}{%.3f--%.3f}"
+                     % (pooled.min(), pooled.max()))
 
     for snr, tag in ((10, "Ten"), (0, "Zero")):
         vals = [r["auc"] for run in runs for r in run["noise"]

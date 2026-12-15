@@ -72,10 +72,13 @@ def tab_duration(runs):
         auc = [r["dur"][i]["auc"] for r in runs]
         f1 = [r["dur"][i]["f1"] for r in runs]
         ece = [r["dur"][i]["ece"] for r in runs]
+        auprc = [r["dur"][i]["auprc"] for r in runs]
+        brier = [r["dur"][i]["brier"] for r in runs]
         cov = [r["dur"][i]["risk"]["0.10"]["coverage"] for r in runs]
         err = [r["dur"][i]["risk"]["0.10"]["error"] for r in runs]
         lines.append(" & ".join(["%4.1f" % d[i], ms(auc), ms(f1), ms(ece),
-                                 ms(cov, "%.2f"), ms(err, "%.2f")]) + r" \\")
+                                 ms(auprc), ms(brier), ms(cov, "%.2f"),
+                                 ms(err, "%.2f")]) + r" \\")
     txt = r"""\begin{table}[t]
 \centering
 \footnotesize
@@ -86,9 +89,9 @@ the top-1 risk rule on labelled records at a 10\,\%% target. Mean $\pm$ s.d. ove
 seeds.}
 \label{tab:duration}
 \resizebox{\linewidth}{!}{%%
-\begin{tabular}{lccccc}
+\begin{tabular}{lccccccc}
 \toprule
-Duration (s) & macro-AUC & macro-F1 & ECE & Coverage & Error \\
+Duration (s) & macro-AUC & macro-F1 & ECE & macro-AUPRC & Brier & Coverage & Error \\
 \midrule
 %s
 \bottomrule
