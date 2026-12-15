@@ -109,7 +109,7 @@ def fig_risk(runs):
                    label="target %s %%" % (float(a) * 100))
         ax[1].axhline(float(a), ls=":", color=c, lw=0.8)
     ax[0].set_xlabel("signal duration (s)")
-    ax[0].set_ylabel("fraction of labelled records auto-reported")
+    ax[0].set_ylabel("coverage (fraction auto-reported)")
     ax[0].set_title("(a) coverage")
     ax[1].set_xlabel("signal duration (s)")
     ax[1].set_ylabel("fraction of wrong reported labels")
